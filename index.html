@@ -4,516 +4,64 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f5f1e8">
-<title>史纲 · 毛中特｜2027 考研知识库</title>
+<meta name="description" content="2027考研个人知识库：政治、数学一、408、英语一。">
+<meta name="robots" content="noindex,nofollow">
+<title>2027 考研知识库</title>
 <style>
-:root{
-  --paper:#f5f1e8;--paper2:#fbf9f4;--ink:#292821;--muted:#777268;
-  --red:#873d38;--red2:#a75b51;--line:#ded7ca;--sage:#687766;
-  --gold:#a48651;--shadow:0 8px 26px rgba(57,45,29,.07);
-  --serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
-  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:16px;line-height:1.9}
-a{color:inherit}
-button{font:inherit}
-.topbar{position:sticky;top:0;z-index:20;background:rgba(245,241,232,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-left))}
-.topinner{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font-size:15px;letter-spacing:.12em;color:var(--red);white-space:nowrap}
-.top-actions{display:flex;gap:8px;align-items:center}
-.smallbtn{border:1px solid var(--line);background:var(--paper2);border-radius:999px;padding:5px 12px;font-family:var(--sans);font-size:12px;color:var(--muted)}
-.hero{max-width:1120px;margin:26px auto 22px;padding:28px 24px 30px;position:relative;overflow:hidden;background:var(--paper2);border:1px solid var(--line);box-shadow:var(--shadow)}
-.hero:after{content:"史纲 · 毛中特";position:absolute;right:-8px;bottom:-34px;font-size:clamp(42px,9vw,100px);letter-spacing:.08em;color:rgba(135,61,56,.055);white-space:nowrap}
-.kicker{font-family:var(--sans);font-size:11px;letter-spacing:.22em;color:var(--red);text-transform:uppercase}
-h1{font-size:clamp(30px,5vw,48px);font-weight:500;line-height:1.3;margin:10px 0 8px;letter-spacing:.06em}
-.hero p{color:var(--muted);margin:0;max-width:660px;font-size:14px}
-.hero-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
-.pill{font-family:var(--sans);font-size:11px;color:var(--red);border:1px solid #d8c2b7;padding:3px 10px;border-radius:99px}
-.layout{max-width:1120px;margin:0 auto 60px;padding:0 16px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px}
-.sidebar{align-self:start;position:sticky;top:76px;background:var(--paper2);border:1px solid var(--line);padding:16px 14px;max-height:calc(100vh - 94px);overflow:auto}
-.side-title{font-family:var(--sans);font-size:10px;letter-spacing:.18em;color:var(--muted);margin:0 0 10px}
-.navlink{display:block;text-decoration:none;padding:7px 9px;border-radius:6px;font-size:14px;color:#5e594f;margin:2px 0}
-.navlink:hover,.navlink.active{background:#eee6da;color:var(--red)}
-.navsub{padding-left:13px;font-size:12px;color:var(--muted)}
-main{min-width:0}
-.section{margin-bottom:42px;scroll-margin-top:90px}
-.section-head{display:flex;align-items:flex-end;gap:14px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}
-.section-no{font-family:var(--sans);font-size:12px;color:var(--red);letter-spacing:.12em}
-h2{font-size:27px;font-weight:500;line-height:1.4;margin:0;letter-spacing:.04em}
-.section-desc{margin-left:auto;color:var(--muted);font-size:12px;font-family:var(--sans)}
-.intro{background:#eee8dc;border-left:3px solid var(--red);padding:13px 16px;margin:16px 0 20px;font-size:14px}
-.timeline{position:relative;margin:18px 0 10px;padding-left:25px}
-.timeline:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:#cbbca9}
-.phase{position:relative;background:var(--paper2);border:1px solid var(--line);padding:17px 18px;margin:0 0 13px;box-shadow:0 3px 12px rgba(57,45,29,.035)}
-.phase:before{content:"";position:absolute;left:-24px;top:23px;width:9px;height:9px;border-radius:50%;background:var(--red);border:2px solid var(--paper)}
-.phase-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.phase h3{font-size:19px;font-weight:500;margin:0}
-.date{font-family:var(--sans);font-size:12px;color:var(--red);letter-spacing:.04em}
-.phase p{margin:7px 0;color:#514d44;font-size:14px}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
-.tag{font-family:var(--sans);font-size:10px;padding:2px 8px;background:#eee9df;color:#655f53;border-radius:3px}
-.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.info{background:var(--paper2);border:1px solid var(--line);padding:14px 15px}
-.info h4{margin:0 0 5px;font-size:15px;font-weight:600;color:var(--red)}
-.info p{margin:0;font-size:13px;color:#555147}
-details{background:var(--paper2);border:1px solid var(--line);margin:10px 0;box-shadow:0 2px 9px rgba(57,45,29,.025)}
-summary{cursor:pointer;list-style:none;padding:13px 16px;display:flex;align-items:center;gap:10px;font-size:16px}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"＋";margin-left:auto;color:var(--red);font-family:var(--sans);font-size:17px}
-details[open]>summary:after{content:"－"}
-.detail-body{padding:0 17px 17px;border-top:1px solid #eee8dd;font-size:14px}
-.detail-body h4{font-size:15px;color:var(--red);font-weight:600;margin:14px 0 4px}
-.detail-body p{margin:6px 0}
-.detail-body ul,.detail-body ol{padding-left:1.4em;margin:6px 0}
-.detail-body li{margin:3px 0}
-.callout{background:#f2e9e2;border-left:3px solid var(--red2);padding:10px 13px;margin:12px 0;font-size:13px}
-.warning{background:#f3eee1;border-left:3px solid var(--gold);padding:10px 13px;margin:12px 0;font-size:13px}
-table{width:100%;border-collapse:collapse;font-size:13px;margin:13px 0;background:var(--paper2)}
-th{background:#eae2d6;color:#51483d;font-weight:600;text-align:left}
-th,td{border:1px solid var(--line);padding:9px 10px;vertical-align:top}
-.table-wrap{overflow-x:auto;border:1px solid var(--line);margin:12px 0}
-.table-wrap table{min-width:650px;margin:0}
-.subheading{font-size:19px;font-weight:500;margin:25px 0 10px;padding-left:10px;border-left:3px solid var(--red)}
-.minor{color:var(--muted);font-size:12px}
-.keyline{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.keyline span{padding:6px 10px;background:#eee8dc;border:1px solid var(--line);font-size:12px}
-.footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px;text-align:center}
-.searchbox{width:100%;border:1px solid var(--line);background:#fffdf8;border-radius:4px;padding:9px 10px;font:13px var(--sans);margin:4px 0 12px}
-.backtop{position:fixed;right:16px;bottom:18px;border:1px solid var(--line);background:rgba(251,249,244,.94);border-radius:50%;width:42px;height:42px;color:var(--red);box-shadow:var(--shadow)}
-@media(max-width:760px){
- .hero{margin:14px 12px 18px;padding:22px 18px}
- .layout{display:block;padding:0 12px}
- .sidebar{position:relative;top:auto;max-height:none;margin-bottom:20px;padding:12px}
- .sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
- .navsub{display:none}
- .section-head{align-items:flex-start;flex-wrap:wrap}
- .section-desc{width:100%;margin-left:0}
- .grid2{grid-template-columns:1fr}
- h2{font-size:24px}
- body{font-size:15px}
-}
-@media print{
- .topbar,.sidebar,.top-actions,.backtop{display:none!important}
- body{background:white;color:#111}
- .layout{display:block;max-width:none}
- .hero{box-shadow:none;margin:0 0 20px}
- details{break-inside:avoid}
- details:not([open])>.detail-body{display:block}
-}
+:root{--paper:#f4f0e7;--paper2:#fbf9f4;--ink:#292821;--muted:#777268;--red:#873d38;--line:#ded7ca;--sage:#687766;--blue:#55748a;--gold:#a48651;--shadow:0 10px 30px rgba(57,45,29,.06);--serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.75}
+a{color:inherit;text-decoration:none}.topbar{position:sticky;top:0;z-index:10;background:rgba(244,240,231,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:12px max(20px,env(safe-area-inset-left))}
+.topinner{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-family:var(--sans);font-size:13px;letter-spacing:.16em;color:var(--red);font-weight:650}.nav{display:flex;gap:22px;font-family:var(--sans);font-size:12px;color:var(--muted)}.nav a:hover{color:var(--red)}
+.wrap{max-width:1120px;margin:auto;padding:32px 22px 70px}.eyebrow{font:11px var(--sans);letter-spacing:.22em;color:var(--red);text-transform:uppercase}
+.hero{position:relative;overflow:hidden;background:var(--paper2);border:1px solid var(--line);box-shadow:var(--shadow);padding:clamp(26px,5vw,54px);margin-bottom:28px}.hero:after{content:"2027";position:absolute;right:18px;bottom:-60px;font:clamp(100px,20vw,220px) Georgia,serif;color:rgba(135,61,56,.045);pointer-events:none}
+h1{font-size:clamp(32px,5vw,54px);font-weight:500;letter-spacing:.07em;line-height:1.3;margin:12px 0}.hero p{max-width:650px;color:var(--muted);font-size:14px;margin:0}.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.pill{font:11px var(--sans);border:1px solid #d8c9b9;border-radius:99px;padding:4px 11px;color:var(--red)}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:12px;margin:34px 0 16px}.sectionhead h2{font-size:22px;font-weight:500;margin:0}.sectionhead span{font:11px var(--sans);color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{display:block;background:var(--paper2);border:1px solid var(--line);padding:22px;min-height:185px;box-shadow:0 3px 14px rgba(57,45,29,.025);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}.card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#c9b9a6}.cardtop{display:flex;justify-content:space-between;align-items:center}.num{font:12px var(--sans);letter-spacing:.14em;color:var(--muted)}.status{font:10px var(--sans);border:1px solid var(--line);border-radius:99px;padding:3px 9px;color:var(--muted)}.status.live{color:var(--red);border-color:#d8c2b7;background:#f7eeea}.symbol{font:26px var(--sans);margin:16px 0 4px}.card h3{font-size:23px;font-weight:500;margin:0 0 5px}.card p{font-size:13px;color:var(--muted);margin:0}.card .enter{display:inline-block;margin-top:18px;font:11px var(--sans);color:var(--red);letter-spacing:.08em}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.feature{background:#eee9df;border:1px solid var(--line);padding:17px}.feature b{display:block;font-size:14px;font-weight:600;margin-bottom:4px}.feature span{font-size:12px;color:var(--muted)}
+.footer{border-top:1px solid var(--line);padding-top:18px;margin-top:46px;color:var(--muted);font:11px/1.8 var(--sans)}
+@media(max-width:700px){.topinner{align-items:flex-start}.nav{gap:12px;flex-wrap:wrap;justify-content:flex-end}.wrap{padding:22px 14px 50px}.grid{grid-template-columns:1fr}.card{min-height:150px}.features{grid-template-columns:1fr}.hero{padding:26px 20px}.sectionhead span{display:none}}
 </style>
 </head>
 <body>
-<header class="topbar"><div class="topinner"><a href="../index.html" style="text-decoration:none;color:var(--red);font-family:var(--sans);font-size:12px;white-space:nowrap">← 知识库首页</a>
-  <div class="brand">考研政治 · 知识手册</div>
-  <div class="top-actions"><button class="smallbtn" onclick="toggleAll(true)">展开全部</button><button class="smallbtn" onclick="toggleAll(false)">收起全部</button></div>
+<header class="topbar"><div class="topinner">
+<a class="brand" href="./index.html">2027 · STUDY ARCHIVE</a>
+<nav class="nav" aria-label="主导航"><a href="#subjects">学科目录</a><a href="#features">知识库功能</a></nav>
 </div></header>
+<div class="wrap">
 <section class="hero">
- <div class="kicker">HISTORY & MAO ZEDONG THOUGHT</div>
- <h1>史纲 · 毛中特</h1>
- <p>从历史分期建立纵向框架，以土地政策与毛泽东思想发展为专题横向串联。先看全局，再进入阶段细节。</p>
- <div class="hero-meta"><span class="pill">历史总览</span><span class="pill">阶段细节</span><span class="pill">专题对照</span><span class="pill">考点易错</span></div>
-</section>
-<div class="layout">
-<aside class="sidebar">
- <p class="side-title">CONTENTS / 目录</p>
- <input class="searchbox" id="search" placeholder="搜索知识点…" oninput="searchContent(this.value)">
- <nav>
-  <a class="navlink" href="#overview">01　大阶段总览</a>
-  <a class="navlink navsub" href="#overview">五大历史阶段</a>
-  <a class="navlink" href="#detail">02　小阶段详解</a>
-  <a class="navlink navsub" href="#old">旧民主主义革命</a>
-  <a class="navlink navsub" href="#new">新民主主义革命</a>
-  <a class="navlink navsub" href="#transition">过渡时期</a>
-  <a class="navlink navsub" href="#explore">社会主义建设探索</a>
-  <a class="navlink navsub" href="#reform">改革开放新时期</a>
-  <a class="navlink navsub" href="#era">中国特色社会主义新时代</a>
-  <a class="navlink" href="#land">03　土地政策专题</a>
-  <a class="navlink" href="#mao">04　毛泽东思想发展</a>
-  <a class="navlink" href="#chains">最后　时间逻辑链</a>
- </nav>
-</aside>
-<main>
-<section class="section" id="overview">
- <div class="section-head"><span class="section-no">PART 01</span><h2>大阶段总览</h2><span class="section-desc">先建立全局框架</span></div>
- <div class="intro">这一部分只抓每个大阶段的社会性质、主要矛盾、历史任务和核心结论。复习时先看这一页，能快速定位历史坐标。</div>
- <div class="timeline">
-  <article class="phase"><div class="phase-top"><h3>旧民主主义革命</h3><span class="date">1840—1919</span></div>
-   <p><b>社会性质：</b>半殖民地半封建社会。</p><p><b>主要矛盾：</b>帝国主义和中华民族的矛盾（最主要）；封建主义和人民大众的矛盾。</p><p><b>历史任务：</b>争取民族独立、人民解放；实现国家富强、人民幸福。</p>
-   <p><b>史纲主线：</b>鸦片战争→太平天国→洋务运动→戊戌维新→辛亥革命。</p><p><b>核心结论：</b>农民阶级、地主阶级洋务派、资产阶级改良派和革命派均不能领导中国革命胜利；资本主义共和国方案在中国行不通。</p>
-   <div class="tags"><span class="tag">无中共土地政策</span><span class="tag">无中共统一战线</span><span class="tag">辛亥革命属旧民主革命</span></div>
-  </article>
-  <article class="phase"><div class="phase-top"><h3>新民主主义革命</h3><span class="date">1919—1949</span></div>
-   <p><b>社会性质：</b>半殖民地半封建社会。<b>历史任务：</b>反帝反封建、反官僚资本主义，推翻三座大山。</p>
-   <p><b>主要矛盾变化：</b>1919—1927帝国主义、封建主义和人民大众的矛盾；1927—1937国民党新军阀同人民大众的矛盾；1937—1945中日民族矛盾上升为最主要矛盾；1945—1949美国支持下国民党反动派和人民大众的矛盾。</p>
-   <p><b>史纲主线：</b>建党、大革命、土地革命战争、抗日战争、解放战争；伴随会议、起义、土地政策和统一战线演变。</p>
-   <p><b>毛中特主线：</b>毛泽东思想萌芽→初步形成→成熟→继续发展；形成新民主主义革命总路线、三大法宝、农村包围城市道路和新民主主义纲领。</p>
-   <div class="callout"><b>高频辨析：</b>中共七大（1945）——史纲角度：确立毛泽东思想为党的指导思想并写入党章；毛中特角度：标志毛泽东思想成熟。要看题目问法。</div>
-  </article>
-  <article class="phase"><div class="phase-top"><h3>过渡时期（新民主主义社会）</h3><span class="date">1949—1956</span></div>
-   <p><b>社会性质：</b>新民主主义社会，是过渡性社会，不是社会主义社会。</p><p><b>主要矛盾：</b>1949—1952，人民大众同帝国主义、封建主义残余及国民党残余势力的矛盾；1952年土改基本完成后，工人阶级和资产阶级的矛盾逐渐成为国内主要矛盾。</p>
-   <p><b>历史任务：</b>完成民主革命遗留任务、恢复国民经济，逐步实现社会主义改造。</p><p><b>史纲与毛中特：</b>国民经济恢复、抗美援朝、一化三改；过渡时期总路线、社会主义改造理论、《论十大关系》提出第二次结合。</p>
-   <div class="callout"><b>关键时间：</b>1956年底三大改造基本完成，标志社会主义基本制度在中国确立。</div>
-  </article>
-  <article class="phase"><div class="phase-top"><h3>社会主义建设初步探索时期</h3><span class="date">1956—1978</span></div>
-   <p><b>社会性质：</b>社会主义社会。<b>主要矛盾：</b>中共八大作出正确判断：人民建立先进工业国的要求同落后农业国现实之间的矛盾；人民经济文化迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾，后来一段时期判断出现偏差。</p>
-   <p><b>历史任务：</b>探索适合中国国情的社会主义建设道路。</p><p><b>核心内容：</b>《论十大关系》《关于正确处理人民内部矛盾的问题》；探索中的成就与曲折。</p>
-   <div class="callout"><b>高频易错：</b>这一时期被实践证明的正确理论成果属于毛泽东思想，不属于中国特色社会主义理论体系；后者从改革开放后开始形成。</div>
-  </article>
-  <article class="phase"><div class="phase-top"><h3>改革开放和社会主义现代化建设新时期</h3><span class="date">1978—2012</span></div>
-   <p><b>社会性质：</b>社会主义初级阶段。<b>主要矛盾：</b>人民日益增长的物质文化需要同落后的社会生产之间的矛盾。</p>
-   <p><b>历史任务：</b>解放和发展生产力，实现现代化，开创、坚持和发展中国特色社会主义。</p>
-   <p><b>理论脉络：</b>邓小平理论→“三个代表”重要思想→科学发展观。</p>
-   <p><b>史纲重点：</b>十一届三中全会、南方谈话、十二大、十三大、十四大、十五大、十六大、十七大、十八大等历史节点。</p>
-  </article>
-  <article class="phase"><div class="phase-top"><h3>中国特色社会主义新时代</h3><span class="date">2012—至今</span></div>
-   <p><b>社会性质：</b>社会主义初级阶段基本国情没有变。<b>主要矛盾：</b>人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾（十九大正式提出）。</p>
-   <p><b>总任务：</b>实现社会主义现代化和中华民族伟大复兴，以中国式现代化全面推进强国建设、民族复兴。</p>
-   <p><b>理论脉络：</b>习近平新时代中国特色社会主义思想。重点包括五位一体、四个全面、新发展理念、中国式现代化、高质量发展等。</p>
-   <div class="callout"><b>高频易错：</b>新时代不意味着我国已经脱离社会主义初级阶段；社会主要矛盾变化，不意味着基本国情和国际地位发生根本改变。</div>
-  </article>
- </div>
+<div class="eyebrow">PERSONAL KNOWLEDGE BASE · 2027</div>
+<h1>把知识，整理成体系。</h1>
+<p>一个持续生长的考研复习空间。以清晰的知识结构、专题关联和重点辨析，陪伴从系统复习到考前冲刺。</p>
+<div class="meta"><span class="pill">学术纸面 × 现代知识库</span><span class="pill">iPad / 手机 / 桌面适配</span><span class="pill">持续扩展</span></div>
 </section>
 
-<section class="section" id="detail">
- <div class="section-head"><span class="section-no">PART 02</span><h2>小阶段详解</h2><span class="section-desc">按时间顺序深入复习</span></div>
- <div class="intro">每个大阶段内部再细分。点击标题展开细节；需要总览时可以收起。史纲侧重史实、会议、斗争和政策；毛中特侧重理论、著作、观点和地位。</div>
-
- <h3 class="subheading" id="old">一、旧民主主义革命时期｜1840—1919</h3>
- <p><b>社会性质：</b>半殖民地半封建社会。<b>主要矛盾：</b>帝国主义和中华民族的矛盾（最主要）、封建主义和人民大众的矛盾。<b>两大历史任务：</b>争取民族独立、人民解放；实现国家富强、人民幸福。</p>
- <p><b>总主线：</b>民族危机不断加深，各阶级先后登上舞台自救，方案最终失败，证明资本主义道路在中国走不通。</p>
- <div class="warning">毛中特视角：本阶段没有中国共产党，也没有毛泽东思想，是历史前提，用来回答“为什么历史和人民选择马克思主义、选择中国共产党”。</div>
- <details open><summary>鸦片战争｜1840—1842</summary><div class="detail-body">
-  <ul><li>《南京条约》签订，中国开始沦为半殖民地半封建社会。</li><li>鸦片战争是中国近代史的开端；中国社会性质和革命性质开始发生变化，革命任务逐渐转为反帝反封建的资产阶级民主革命。</li></ul>
-  <div class="callout">易错：鸦片战争后是“开始沦为”；《辛丑条约》后才是“完全沦为”半殖民地半封建社会。</div>
- </div></details>
- <details><summary>太平天国运动｜1851—1864｜农民阶级</summary><div class="detail-body">
-  <h4>纲领与性质</h4><ul><li>《天朝田亩制度》：农民阶级反封建的革命纲领；体现绝对平均主义，具有空想性，无法真正实施。</li><li>《资政新篇》：近代中国第一个具有资本主义色彩的改革方案；不是农民革命实践的产物，没有实行。</li></ul>
-  <h4>评价</h4><p><b>失败根本原因：</b>农民阶级自身的局限性，而不是简单归结为帝国主义、封建势力太强。历史意义：沉重打击清王朝和外国侵略势力，是旧式农民战争的最高峰。局限：农民阶级不能担负起领导反帝反封建革命的重任。</p>
- </div></details>
- <details><summary>洋务运动｜1861—1894｜地主阶级洋务派</summary><div class="detail-body">
-  <p><b>代表：</b>奕䜣、曾国藩、李鸿章、左宗棠、张之洞。<b>口号：</b>自强（军事工业）、求富（民用企业）。<b>指导思想：</b>中体西用。</p>
-  <p><b>主要成果：</b>近代军事工业、民用工业、新式海陆军、新式学堂，派遣留学生。<b>历史地位：</b>中国近代化的开端。</p>
-  <p><b>失败标志：</b>甲午中日战争中北洋水师全军覆没。<b>失败根本原因：</b>企图通过学习西方技术维护封建统治，没有触及封建制度根基。</p>
- </div></details>
- <details><summary>戊戌维新运动｜1898｜资产阶级改良派</summary><div class="detail-body">
-  <p><b>代表：</b>康有为、梁启超。<b>主张：</b>君主立宪、发展资本主义。<b>性质：</b>资产阶级性质的改良运动，同时具有爱国救亡和思想启蒙意义。</p>
-  <p><b>历史意义：</b>推动思想启蒙，促进民族意识觉醒。<b>失败根本原因：</b>资产阶级维新派自身软弱性——不敢否定封建主义、对帝国主义抱有幻想、惧怕人民群众。</p>
-  <div class="callout">结论：资产阶级改良道路在中国走不通。</div>
- </div></details>
- <details><summary>辛亥革命｜1911｜资产阶级革命派</summary><div class="detail-body">
-  <h4>革命准备</h4><ul><li>兴中会（1894）：第一个革命团体。</li><li>同盟会（1905）：第一个全国性资产阶级革命政党。</li></ul>
-  <h4>三民主义</h4><ul><li><b>民族主义：</b>驱除鞑虏，恢复中华；主要反满清，没有明确提出反帝。</li><li><b>民权主义：</b>创立民国，是核心，主张建立资产阶级共和国。</li><li><b>民生主义：</b>平均地权，不是把土地分给农民。</li></ul>
-  <h4>成果与意义</h4><ul><li>1912年中华民国成立；《中华民国临时约法》是中国历史上第一部具有资产阶级共和国宪法性质的法典。</li><li>推翻清王朝，结束两千多年君主专制制度；建立共和，使民主共和观念深入人心；推动思想解放和社会变革；一定程度打击帝国主义侵略势力。</li></ul>
-  <h4>局限与失败</h4><ul><li>没有提出彻底反帝反封建的革命纲领；没有充分发动和依靠人民群众；没有建立坚强的革命政党。</li><li>革命果实被袁世凯窃取。根本局限：没有改变半殖民地半封建社会性质，没有完成反帝反封建任务。</li></ul>
-  <div class="callout">结论：资产阶级共和国方案在中国行不通。辛亥革命是旧民主主义革命的高峰，不属于新民主主义革命，也不属于毛泽东思想发展阶段。</div>
- </div></details>
- <details><summary>辛亥革命后至五四运动前｜1912—1919</summary><div class="detail-body">
-  <ul><li>二次革命、护国运动、护法运动相继失败。</li><li>新文化运动兴起（1915）。前期口号是民主与科学，反对封建礼教；局限在知识分子圈子，脱离群众，没有马克思主义指导。</li><li>十月革命给中国送来马克思主义，为五四运动作了思想准备。</li></ul>
-  <div class="callout"><b>本阶段阶级总结：</b>农民阶级（太平天国）→地主阶级洋务派（洋务运动）→资产阶级改良派（戊戌维新）→资产阶级革命派（辛亥革命）。旧民主主义革命领导阶级是资产阶级，革命性质是资产阶级民主革命，最终失败。</div>
- </div></details>
-
- <h3 class="subheading" id="new">二、新民主主义革命时期｜1919—1949</h3>
- <p><b>社会性质：</b>半殖民地半封建社会。<b>革命总任务：</b>反帝、反封建、反官僚资本主义。<b>革命性质：</b>资产阶级民主革命（新民主主义革命）。<b>领导力量：</b>无产阶级及其先锋队中国共产党。</p>
- <div class="keyline"><span>大革命 1919—1927：萌芽</span><span>土地革命 1927—1937：初步形成</span><span>抗日战争 1937—1945：成熟</span><span>解放战争 1945—1949：继续发展</span></div>
- <details open><summary>① 大革命时期（国民革命）｜1919—1927｜毛思想萌芽</summary><div class="detail-body">
-  <p><b>主要矛盾：</b>帝国主义、封建主义和人民大众的矛盾。<b>统一战线：</b>国民革命统一战线，第一次国共合作，党内合作。<b>土地政策：</b>尚无独立、成熟的土地革命纲领。</p>
-  <h4>史纲：重要事件与会议</h4><ol>
-   <li><b>五四运动（1919）：</b>工人阶级登上历史舞台；促进马克思主义在中国传播；是新民主主义革命的开端。</li>
-   <li><b>中共一大（1921）：</b>宣告中国共产党成立；目标是实现社会主义、共产主义；没有提出反帝反封建民主革命纲领。</li>
-   <li><b>中共二大（1922）：</b>第一次明确提出反帝反封建的民主革命纲领（最低纲领）；最高纲领是实现共产主义。</li>
-   <li><b>中共三大（1923）：</b>决定同国民党实行党内合作，共产党员以个人身份加入国民党。</li>
-   <li><b>国民党一大（1924）：</b>第一次国共合作正式形成；新三民主义成为合作的政治基础；确立联俄、联共、扶助农工三大政策。</li>
-   <li><b>北伐战争（1926）：</b>打击吴佩孚、孙传芳、张作霖，革命形成高潮。</li>
-   <li><b>失败（1927）：</b>四一二、七一五反革命政变。主观原因是陈独秀右倾机会主义错误，放弃无产阶级革命领导权。教训：必须掌握革命武装、坚持无产阶级领导权。</li>
-  </ol>
-  <h4>毛中特：萌芽阶段理论与著作</h4><p><b>代表著作：</b>《中国社会各阶级的分析》《湖南农民运动考察报告》。</p><ol><li>分清敌友是革命的首要问题。</li><li>农民是中国革命的主力军。</li><li>无产阶级是革命的领导力量。</li></ol>
-  <p><b>定位：</b>对中国革命基本问题的初步探索，尚未形成完整革命道路理论。</p>
-  <div class="warning"><b>易错：</b>一大只有最高纲领，没有最低纲领；二大才提出反帝反封建。党内合作不等于党外合作。五四运动是大革命的准备，不是国共合作大革命本身。</div>
- </div></details>
- <details><summary>② 土地革命战争时期（十年内战）｜1927—1937｜毛思想初步形成</summary><div class="detail-body">
-  <p><b>主要矛盾：</b>国民党新军阀与人民大众的矛盾。<b>统一战线：</b>第一次国共合作破裂，党独立开展土地革命和武装斗争。</p>
-  <h4>土地政策</h4><ol><li>《井冈山土地法》（1928）：我党第一个土地法，规定没收一切土地，存在侵犯中农利益等缺陷。</li><li>《兴国土地法》（1929）：将“没收一切土地”修正为没收地主阶级土地，保护中农。</li></ol>
-  <p><b>土地革命路线：</b>依靠贫雇农，联合中农，限制富农，保护中小工商业者，消灭地主阶级。土地归农民个体所有。</p>
-  <h4>史纲：会议、起义与长征</h4><ol>
-   <li><b>八七会议（1927.8.7）：</b>确定土地革命和武装反抗国民党反动派的总方针；毛泽东提出“枪杆子里面出政权”。</li>
-   <li><b>南昌起义（1927.8.1）：</b>打响武装反抗国民党反动派第一枪，是中国共产党独立领导革命战争、创建人民军队和武装夺取政权的开端。</li>
-   <li><b>秋收起义（1927.9）：</b>毛泽东领导，放弃攻打大城市，转向农村；随后开辟井冈山革命根据地——第一个农村革命根据地。</li>
-   <li><b>古田会议（1929）：</b>确立思想建党、政治建军原则。</li>
-   <li><b>三次“左”倾错误：</b>瞿秋白、李立三、王明；王明“左”倾错误危害最大，导致第五次反“围剿”失败。</li>
-   <li><b>遵义会议（1935.1）：</b>挽救党、红军和中国革命；是中国共产党独立自主地运用马克思主义原理解决自身问题的开始，在军事和组织上纠正王明“左”倾错误，尚未在思想上彻底清算。</li>
-   <li><b>长征（1934.10—1936.10）：</b>三大主力红军在甘肃会宁会师，长征胜利结束。</li>
-  </ol>
-  <h4>毛中特：初步形成</h4><p><b>代表著作：</b>《中国的红色政权为什么能够存在？》《井冈山的斗争》《星星之火，可以燎原》《反对本本主义》。</p>
-  <ul><li>核心理论：农村包围城市、武装夺取政权道路理论，是毛泽东思想初步形成的标志。</li><li>《星星之火，可以燎原》：批评城市中心论，阐明农村包围城市道路。</li><li>《反对本本主义》：提出“没有调查，没有发言权”，初步阐述实事求是思想路线。</li></ul>
-  <div class="warning">易错：遵义会议不是马克思主义中国化的开端，也不是毛泽东思想初步形成的标志；初步形成的标志是农村包围城市道路理论的提出。</div>
- </div></details>
- <details><summary>③ 全民族抗日战争时期｜1937—1945｜毛思想成熟</summary><div class="detail-body">
-  <p><b>主要矛盾：</b>中日民族矛盾上升为最主要矛盾。<b>统一战线：</b>抗日民族统一战线，第二次国共合作，党外合作。<b>土地政策：</b>减租减息，削弱封建剥削但不没收地主土地，旨在团结地主阶级共同抗日。</p>
-  <h4>史纲：重要事件</h4><ol>
-   <li><b>七七事变（1937.7.7）：</b>全面抗战爆发。</li>
-   <li><b>洛川会议（1937）：</b>制定全面抗战路线，即人民战争路线，区别于国民党的片面抗战路线。</li>
-   <li><b>平型关大捷：</b>全民族抗战以来中国军队取得的第一次重大胜利。</li>
-   <li><b>皖南事变：</b>统一战线内部摩擦；中共采取发展进步势力、争取中间势力、孤立顽固势力的方针。</li>
-   <li><b>延安整风运动（1941—1945）：</b>反对主观主义（最主要）、宗派主义、党八股；主观主义表现为教条主义和经验主义。全党进一步确立实事求是的思想路线。</li>
-   <li><b>中共七大（1945，延安）：</b>确立毛泽东思想为党的指导思想并写入党章。</li>
-  </ol>
-  <h4>毛中特：成熟阶段理论与著作</h4><p><b>代表著作：</b>《实践论》《矛盾论》《论持久战》《〈共产党人〉发刊词》《新民主主义论》《论联合政府》。</p>
-  <ul><li>三大法宝：统一战线、武装斗争、党的建设（《〈共产党人〉发刊词》）。</li><li>完整阐述新民主主义革命总路线、新民主主义政治纲领、经济纲领和文化纲领。</li><li>系统区分新旧民主主义革命，论述新民主主义社会的过渡性质。</li><li>系统回答新民主主义革命一系列根本问题，标志毛泽东思想走向成熟。</li></ul>
-  <div class="callout">七大双重考点：史纲问“党的指导思想”——确立毛泽东思想为指导思想；毛中特问“成熟标志”——毛泽东思想成熟。</div>
-  <div class="warning">易错：减租减息只是减轻封建剥削，不是没收地主土地；发展进步势力、争取中间势力、孤立顽固势力是抗日民族统一战线策略总方针。</div>
- </div></details>
- <details><summary>④ 解放战争时期｜1945—1949｜毛思想继续发展</summary><div class="detail-body">
-  <p><b>主要矛盾：</b>美国支持下的国民党反动派和人民大众的矛盾。<b>统一战线：</b>人民民主统一战线。</p>
-  <h4>土地政策</h4><ul><li>《五四指示》（1946）：由减租减息逐步转向没收地主土地、分配给农民。</li><li>《中国土地法大纲》（1947）：废除封建剥削土地制度，实行耕者有其田。</li></ul>
-  <h4>史纲：重要事件</h4><ol>
-   <li><b>重庆谈判（1945.8）：</b>签订《双十协定》，确认和平建国基本方针。</li>
-   <li><b>内战全面爆发（1946.6）：</b>国民党进攻中原解放区。</li>
-   <li><b>1947年：</b>提出“打倒蒋介石，解放全中国”。</li>
-   <li><b>三大战役（1948.9—1949.1）：</b>辽沈、淮海、平津战役，战略决战。</li>
-   <li><b>七届二中全会（1949.3，西柏坡）：</b>工作重心由农村转向城市；提出“两个务必”；提出由新民主主义向社会主义转变的总任务。</li>
-   <li><b>渡江战役（1949.4）：</b>解放南京，国民党反动统治覆灭。</li>
-   <li><b>中华人民共和国成立（1949.10.1）：</b>标志新民主主义革命基本胜利。</li>
-  </ol>
-  <h4>毛中特：继续发展</h4><p><b>代表著作：</b>《目前形势和我们的任务》《在晋绥干部会议上的讲话》《论人民民主专政》。</p>
-  <ul><li>《在晋绥干部会议上的讲话》：完整提出新民主主义革命总路线和土地改革总路线。</li><li>《目前形势和我们的任务》：提出新民主主义革命三大经济纲领。</li><li>《论人民民主专政》：系统阐述人民民主专政理论，奠定新中国国体理论基础。</li></ul>
-  <div class="callout"><b>三大经济纲领：</b>没收封建地主阶级土地归农民所有；没收官僚资本归新民主主义国家所有；保护民族工商业。</div>
-  <div class="warning">易错：七届二中全会标志工作重心转移；新中国成立标志新民主主义革命基本胜利。</div>
- </div></details>
- <div class="table-wrap"><table><thead><tr><th>小时期</th><th>时间</th><th>毛思想发展</th><th>标志性理论</th></tr></thead><tbody>
- <tr><td>大革命</td><td>1919—1927</td><td>萌芽</td><td>分清敌友、农民问题重要性</td></tr><tr><td>土地革命战争</td><td>1927—1937</td><td>初步形成</td><td>农村包围城市、武装夺取政权</td></tr><tr><td>抗日战争</td><td>1937—1945</td><td>成熟</td><td>新民主主义完整理论体系、三大法宝</td></tr><tr><td>解放战争</td><td>1945—1949</td><td>继续发展</td><td>总路线、三大经济纲领、人民民主专政</td></tr>
- </tbody></table></div>
- <p><b>四次统一战线脉络：</b>国民革命统一战线→第一次国共合作破裂→抗日民族统一战线→人民民主统一战线。</p>
-
- <h3 class="subheading" id="transition">三、过渡时期｜1949—1956</h3>
- <p><b>社会性质：</b>新民主主义社会，是过渡性社会，非独立社会形态；社会主义因素居于领导地位并不断壮大。<b>总任务：</b>完成民主革命遗留任务、恢复国民经济、变革所有制、确立社会主义制度。毛泽东思想在这一时期继续发展。</p>
- <div class="keyline"><span>国民经济恢复时期 1949—1952</span><span>社会主义改造时期 1953—1956</span></div>
- <details open><summary>① 国民经济恢复时期｜1949—1952</summary><div class="detail-body">
-  <p><b>主要矛盾：</b>人民大众同帝国主义、封建主义残余及国民党反动派残余势力的矛盾。<b>总任务：</b>完成民主革命遗留任务、巩固新生政权、恢复国民经济。<b>土地政策：</b>新解放区土改，保存富农经济。<b>所有制：</b>国营经济领导下五种经济成分并存，土地为农民个体所有。</p>
-  <h4>史纲事件</h4><ol>
-   <li><b>中华人民共和国成立（1949.10.1）：</b>标志新民主主义革命基本胜利，结束半殖民地半封建社会，中国进入新民主主义过渡社会；不是进入社会主义社会。</li>
-   <li><b>完成民主革命遗留任务（1949—1952）：</b>追剿国民党残余势力、剿匪；在新解放区废除封建宗法制度；镇压反革命；结束全国割据和战乱局面。</li>
-   <li><b>抗美援朝（1950—1953）：</b>保卫国家安全，打破美军不可战胜神话，提升民族自信，巩固人民政权。</li>
-   <li><b>《中华人民共和国土地改革法》（1950）：</b>废除地主阶级封建土地所有制，实行农民土地所有制；保存富农经济、政治上中立富农。土改后广大农民获得土地，封建土地制度被废除。</li>
-   <li><b>三反五反：</b>三反（党政机关）——反贪污、反浪费、反官僚主义；五反（工商业者）——反行贿、反偷税漏税、反盗骗国家财产、反偷工减料、反盗窃经济情报。</li>
-   <li><b>1952年底：</b>国民经济全面恢复，工农业生产恢复到历史最高水平，为工业化和社会主义改造奠定基础。</li>
-  </ol>
-  <h4>毛中特：新民主主义社会建设思想</h4><ul><li>人民民主专政理论在新中国得到实践，确立工人阶级领导、工农联盟为基础、各革命阶级联合专政的国体。</li><li>新民主主义五种经济成分：国营经济（领导）、合作社经济、个体经济、私人资本主义经济、国家资本主义经济。</li><li>先完成民主革命遗留任务，再全面转向社会主义革命。</li></ul>
-  <div class="callout"><b>核心结论：</b>1949—1952不搞社会主义改造，先扫尾、恢复、巩固政权；此时主要矛盾仍带有民主革命性质。</div>
-  <div class="warning">易错：建国不等于进入社会主义社会；建国初土改保存富农经济；1949年后不是立即开始三大改造，1953年正式提出过渡时期总路线。</div>
- </div></details>
- <details><summary>② 社会主义改造时期｜1953—1956</summary><div class="detail-body">
-  <p><b>主要矛盾：</b>工人阶级和资产阶级的矛盾。<b>总任务：</b>一化三改，实现工业化并改造生产资料私有制。<b>土地政策：</b>农业合作化，农民私有土地逐步转为集体所有。</p>
-  <h4>过渡时期总路线（1953）</h4><p>“一化三改”“一体两翼”：主体是社会主义工业化；两翼是农业、手工业和资本主义工商业社会主义改造。工业化与改造同时并举。</p>
-  <h4>三大改造路径</h4><ul>
-   <li><b>农业：</b>互助组（私有基础上的互助）→初级农业生产合作社（土地入股、半社会主义性质）→高级农业生产合作社（集体所有）。原则：自愿互利、典型示范、国家帮助。农业改造遵循先合作化、后机械化。</li>
-   <li><b>手工业：</b>手工业小组→供销合作社→生产合作社。</li>
-   <li><b>资本主义工商业：</b>和平赎买。初级国家资本主义（加工订货、统购包销）→高级国家资本主义（公私合营）；分配经历“四马分肥”到全行业公私合营后的定息。</li>
-  </ul>
-  <p><b>1956年底：</b>三大改造基本完成，生产资料私有制社会主义改造基本完成，社会主义基本制度在中国确立，中国进入社会主义初级阶段。</p>
-  <h4>毛中特理论</h4><ul><li>过渡时期总路线理论，创造性提出通过和平方式实现社会主义改造。</li><li>社会主义改造理论：农业合作化、手工业合作化、资本主义工商业和平赎买。</li><li>1956年提出马克思主义同中国实际的第二次结合，为探索中国自己的社会主义建设道路开路。</li></ul>
-  <div class="warning">易错：一化三改不是先工业化、后改造，而是同时并举；和平赎买是中国的创造性经验；1956年进入的是社会主义初级阶段，不是发达社会主义；改造完成后农村土地转为集体所有。</div>
- </div></details>
- <div class="table-wrap"><table><thead><tr><th>时期</th><th>时间</th><th>核心理论</th><th>核心变革</th></tr></thead><tbody>
- <tr><td>国民经济恢复</td><td>1949—1952</td><td>人民民主专政、新民主主义社会建设</td><td>完成土改、巩固政权、恢复经济</td></tr><tr><td>社会主义改造</td><td>1953—1956</td><td>过渡时期总路线、和平赎买、三大改造理论</td><td>私有制转为公有制，确立社会主义制度</td></tr></tbody></table></div>
- <div class="callout"><b>三个时间点：</b>1949年——革命胜利、社会性质由半殖民地半封建社会转为新民主主义社会；1952年——民主革命遗留任务基本完成；1956年——社会主义制度基本确立。</div>
-
- <h3 class="subheading" id="explore">四、社会主义建设初步探索时期｜1956—1978</h3>
- <p><b>社会性质：</b>社会主义社会。<b>总任务：</b>探索适合中国国情的社会主义建设道路，区别于苏联模式。毛泽东思想在这一时期继续发展，主要指被实践证明的正确理论原则和经验总结；晚年错误理论和实践不属于毛泽东思想。</p>
- <details open><summary>① 全面建设社会主义的早期探索｜1956—1966</summary><div class="detail-body">
-  <p><b>主要矛盾：</b>中共八大正确判断：人民建立先进工业国的要求同落后农业国现实之间的矛盾；人民经济文化迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾。<b>总任务：</b>集中力量发展社会生产力，实现国家工业化，逐步满足人民物质文化需要。</p>
-  <h4>史纲事件</h4><ol>
-   <li><b>中共八大（1956）：</b>正确分析国内主要矛盾变化，指出主要任务是集中力量发展社会生产力，把中国从落后农业国变为先进工业国；是党执政后对社会主义建设道路的正确探索。</li>
-   <li><b>反右派斗争扩大化（1957）：</b>最初目的是反击极少数右派进攻，后来严重扩大化，误伤干部和知识分子，并改变了八大关于主要矛盾的正确判断。</li>
-   <li><b>社会主义建设总路线（1958）：</b>“鼓足干劲，力争上游，多快好省地建设社会主义”；反映群众改变落后面貌的愿望，但忽视客观经济规律。</li>
-   <li><b>大跃进：</b>片面追求工农业生产高指标、高速度，浮夸风盛行，造成国民经济比例严重失调。</li>
-   <li><b>人民公社化运动：</b>追求“一大二公”，规模大、公有化程度高，出现平均主义和“大锅饭”，超越农村生产力发展水平，挫伤农民积极性。</li>
-   <li><b>1959—1961三年严重经济困难：</b>与大跃进、人民公社化运动失误有关，也叠加自然灾害和外部因素。</li>
-   <li><b>国民经济调整（1961—1965）：</b>实行“调整、巩固、充实、提高”八字方针，国民经济逐步恢复和发展。</li>
-   <li><b>三届全国人大一次会议（1964）：</b>提出工业、农业、国防、科学技术四个现代化目标。</li>
-  </ol>
-  <h4>毛中特：探索阶段理论与著作</h4><ul>
-   <li><b>《论十大关系》（1956）：</b>提出“以苏为鉴”，探索适合中国国情的社会主义建设道路，是党探索中国自己的社会主义建设道路的开篇之作。</li>
-   <li><b>《关于正确处理人民内部矛盾的问题》（1957）：</b>区分敌我矛盾（对抗性，专政方法）和人民内部矛盾（非对抗性，民主方法、说服教育）；指出正确处理人民内部矛盾是国家政治生活的主题，提出“团结—批评—团结”的方法。</li>
-   <li><b>社会主义社会基本矛盾理论：</b>生产关系和生产力、上层建筑和经济基础之间的矛盾；社会主义社会基本矛盾具有非对抗性，可以通过社会主义制度本身不断得到解决。</li>
-  </ul>
-  <div class="warning">易错：《论十大关系》不是毛泽东思想成熟标志，而是探索中国社会主义建设道路的开篇；人民内部矛盾用民主方法，敌我矛盾用专政方法；八大没有把阶级矛盾作为国内主要矛盾。</div>
- </div></details>
- <details><summary>② 曲折发展时期｜1966—1976</summary><div class="detail-body">
-  <p><b>主要情况：</b>理论上出现偏差，阶级斗争被扩大化；本时期以“文化大革命”为主线，社会主义建设探索出现重大曲折和失误。</p>
-  <ul><li><b>文化大革命（1966—1976）：</b>由领导者错误发动，被反革命集团利用，给党、国家和各族人民带来严重灾难的内乱。</li><li><b>建设成就：</b>国防科技取得“两弹一星”等重大突破；工农业基础、交通运输等方面仍有进展；不能全盘否定。</li><li><b>1976年：</b>周恩来、朱德、毛泽东相继逝世；粉碎“四人帮”，标志“文化大革命”结束。</li></ul>
-  <p><b>毛中特定位：</b>这一时期错误的理论和实践不属于毛泽东思想。探索中积累的正确经验，为后来改革开放和中国特色社会主义理论体系形成提供历史前提和理论借鉴。</p>
-  <div class="warning">易错：文化大革命不是正确的社会主义建设实践；文革时期也并非没有任何建设成就。</div>
- </div></details>
- <div class="callout"><b>两个“开篇”：</b>《论十大关系》是探索中国自己的社会主义建设道路的开篇；改革开放是中国特色社会主义道路的开篇。两类矛盾：敌我矛盾用专政，人民内部矛盾用民主。</div>
-
- <h3 class="subheading" id="reform">五、改革开放和社会主义现代化建设新时期｜1978—2012</h3>
- <p><b>社会性质：</b>社会主义初级阶段。<b>总任务：</b>解放和发展社会生产力，实行改革开放，开创、坚持、发展中国特色社会主义。<b>主要矛盾：</b>人民日益增长的物质文化需要同落后的社会生产之间的矛盾。理论脉络：邓小平理论、“三个代表”重要思想、科学发展观。</p>
- <details open><summary>① 改革开放起步与中国特色社会主义开创｜1978—1992｜邓小平理论形成</summary><div class="detail-body">
-  <p><b>总任务：</b>拨乱反正，把工作重心转移到经济建设上来，实行改革开放，开创中国特色社会主义道路。<b>土地制度：</b>家庭联产承包责任制，土地所有权归集体，经营权下放农户。</p>
-  <h4>史纲节点</h4><ol>
-   <li><b>十一届三中全会（1978）：</b>重新确立解放思想、实事求是的思想路线；作出工作中心转移到经济建设、实行改革开放的历史性决策；标志进入改革开放和社会主义现代化建设新时期。</li>
-   <li><b>1979年：</b>设立深圳、珠海、汕头、厦门经济特区。</li>
-   <li><b>十一届六中全会（1981）：</b>通过《关于建国以来党的若干历史问题的决议》，科学评价毛泽东和毛泽东思想。</li>
-   <li><b>十二大（1982）：</b>邓小平提出“建设有中国特色的社会主义”。</li>
-   <li><b>十三大（1987）：</b>系统阐述社会主义初级阶段理论，提出“一个中心、两个基本点”的基本路线和“三步走”现代化发展战略。</li>
-   <li><b>南方谈话（1992）：</b>回答姓“资”姓“社”问题，提出社会主义本质、“三个有利于”、计划和市场都是经济手段等重要论断，推动改革开放进入新阶段。</li>
-  </ol>
-  <h4>毛中特：邓小平理论</h4><ul><li>社会主义初级阶段理论。</li><li>社会主义市场经济理论：计划和市场都是经济手段。</li><li>社会主义本质论：解放生产力、发展生产力，消灭剥削、消除两极分化，最终达到共同富裕。</li><li>改革开放理论、“三步走”发展战略、“两手抓，两手都要硬”。</li><li>十五大正式把邓小平理论确立为党的指导思想并写入党章。</li></ul>
-  <div class="warning">易错：建设有中国特色社会主义是十二大提出，不是十一届三中全会；邓小平理论在十五大正式确立为指导思想；市场经济不等于资本主义。</div>
- </div></details>
- <details><summary>② 改革开放新阶段与中国特色社会主义推向21世纪｜1992—2002｜“三个代表”重要思想</summary><div class="detail-body">
-  <p><b>总任务：</b>建立社会主义市场经济体制，深化改革、扩大开放，把中国特色社会主义推向21世纪。统一战线为爱国统一战线。</p>
-  <h4>史纲节点</h4><ul><li><b>十四大（1992）：</b>明确经济体制改革目标是建立社会主义市场经济体制。</li><li><b>十五大（1997）：</b>邓小平理论确立为党的指导思想并写入党章；提出公有制为主体、多种所有制经济共同发展的基本经济制度。</li><li><b>2001年：</b>加入世界贸易组织，对外开放进入新阶段。</li><li><b>十六大（2002）：</b>召开。</li></ul>
-  <h4>毛中特：“三个代表”重要思想</h4><p>中国共产党始终代表中国先进生产力的发展要求、代表中国先进文化的前进方向、代表中国最广大人民的根本利益。回答“建设什么样的党、怎样建设党”。十六大确立为党的指导思想。</p>
-  <div class="warning">易错：十四大确立的是建立社会主义市场经济体制的改革目标，不等于市场经济体制当时已经全部建立；“三个代表”回答党的建设问题，不是“什么是社会主义、怎样建设社会主义”。</div>
- </div></details>
- <details><summary>③ 全面建设小康社会、坚持和发展中国特色社会主义｜2002—2012｜科学发展观</summary><div class="detail-body">
-  <p><b>总任务：</b>推动科学发展、促进社会和谐，全面建设小康社会。统一战线为爱国统一战线。农村土地制度逐步探索土地流转，为后续三权分置作准备。</p>
-  <h4>史纲节点</h4><ul><li><b>十六大（2002）：</b>提出全面建设小康社会的奋斗目标。</li><li><b>2003年：</b>非典疫情后，进一步提出科学发展观。</li><li><b>十七大（2007）：</b>系统阐述科学发展观。</li><li><b>十八大（2012）：</b>召开，本阶段结束。</li></ul>
-  <h4>毛中特：科学发展观</h4><ul><li>第一要义：发展。</li><li>核心：以人为本。</li><li>基本要求：全面协调可持续。</li><li>根本方法：统筹兼顾。</li><li>回答“实现什么样的发展、怎样发展”。</li><li>十八大将科学发展观确立为党的指导思想。</li></ul>
-  <div class="warning">易错：科学发展观核心是以人为本，第一要义才是发展；十六大提出“全面建设”小康社会，之后提出“全面建成”。</div>
- </div></details>
- <div class="table-wrap"><table><thead><tr><th>时期</th><th>理论成果</th><th>回答的核心问题</th><th>标志性会议</th></tr></thead><tbody>
- <tr><td>1978—1992</td><td>邓小平理论</td><td>什么是社会主义、怎样建设社会主义</td><td>十一届三中全会、十二大、十三大</td></tr>
- <tr><td>1992—2002</td><td>“三个代表”重要思想</td><td>建设什么样的党、怎样建设党</td><td>十四大、十五大、十六大</td></tr>
- <tr><td>2002—2012</td><td>科学发展观</td><td>实现什么样的发展、怎样发展</td><td>十七大、十八大</td></tr>
- </tbody></table></div>
-
- <h3 class="subheading" id="era">六、中国特色社会主义新时代｜2012—至今</h3>
- <p><b>社会性质：</b>社会主义初级阶段，基本国情没有变。<b>总任务：</b>实现社会主义现代化和中华民族伟大复兴，以中国式现代化全面推进强国建设、民族复兴。<b>主要矛盾：</b>人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾。</p>
- <details open><summary>① 新时代开启、全面建成小康社会决胜阶段｜2012—2017</summary><div class="detail-body">
-  <p><b>理论：</b>习近平新时代中国特色社会主义思想逐步形成。<b>总任务：</b>打赢脱贫攻坚战，推进全面从严治党，为全面建成小康社会收官打下基础。<b>土地政策：</b>提出农村土地三权分置，即所有权、承包权、经营权分置，经营权可以流转。</p>
-  <h4>史纲节点</h4><ul><li><b>十八大（2012）：</b>提出全面建成小康社会目标和“两个一百年”奋斗目标，开启中国特色社会主义新时代。</li><li>2012年后推进全面从严治党，开展反腐败斗争。</li><li><b>2013年：</b>提出“一带一路”倡议。</li><li><b>2015年：</b>中央扶贫开发工作会议部署脱贫攻坚。</li><li><b>十八届六中全会（2016）：</b>专题研究全面从严治党。</li></ul>
-  <h4>理论创新方向</h4><ul><li>统筹推进“五位一体”总体布局，协调推进“四个全面”战略布局。</li><li>新发展理念：创新、协调、绿色、开放、共享。</li><li>总体国家安全观、新时代强军思想、人类命运共同体理念。</li></ul>
-  <div class="warning">易错：十八大没有正式提出新的社会主要矛盾表述，十九大才作出新论断；进入新时代不意味着脱离社会主义初级阶段。</div>
- </div></details>
- <details><summary>② 全面建成小康社会、开启新征程｜2017—2022</summary><div class="detail-body">
-  <p><b>理论：</b>习近平新时代中国特色社会主义思想确立为指导思想。<b>总任务：</b>决胜全面小康、打赢脱贫攻坚战，谋划现代化强国两步走战略。</p>
-  <h4>史纲节点</h4><ul><li><b>十九大（2017）：</b>正式提出我国社会主要矛盾新表述；将习近平新时代中国特色社会主义思想确立为党的指导思想并写入党章。</li><li><b>两步走战略安排：</b>到2035年基本实现社会主义现代化；到本世纪中叶建成富强民主文明和谐美丽的社会主义现代化强国。</li><li><b>2020年：</b>脱贫攻坚战取得全面胜利，全面建成小康社会。</li><li><b>2021年：</b>庆祝建党100周年，第一个百年奋斗目标实现；十九届六中全会通过党的第三个历史决议。</li></ul>
-  <h4>毛中特：理论核心</h4><p>回答新时代坚持和发展什么样的中国特色社会主义、怎样坚持和发展中国特色社会主义，建设什么样的社会主义现代化强国、怎样建设社会主义现代化强国，建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党。</p>
-  <ul><li>中国式现代化理论的初步阐释。</li><li>全过程人民民主。</li><li>生态文明建设、共同富裕。</li></ul>
-  <div class="warning">易错：2035年是基本实现社会主义现代化，不是建成现代化强国；全面建成小康社会是在2020年，不是2017年。</div>
- </div></details>
- <details><summary>③ 全面建设社会主义现代化国家新阶段｜2022—至今</summary><div class="detail-body">
-  <p><b>总任务：</b>以中国式现代化全面推进中华民族伟大复兴。</p>
-  <h4>史纲节点</h4><ul><li><b>二十大（2022）：</b>明确中心任务：团结带领全国各族人民全面建成社会主义现代化强国、实现第二个百年奋斗目标，以中国式现代化全面推进中华民族伟大复兴。</li><li>系统阐述中国式现代化的中国特色、本质要求和重大原则，对教育、科技、人才作出统筹部署。</li><li>后续重要部署：高质量发展是全面建设社会主义现代化国家的首要任务；发展新质生产力。</li></ul>
-  <h4>毛中特理论</h4><ul><li>中国式现代化理论。</li><li>高质量发展是全面建设社会主义现代化国家的首要任务。</li><li>新质生产力。</li></ul>
-  <div class="callout"><b>中国式现代化五个中国特色：</b>人口规模巨大、全体人民共同富裕、物质文明和精神文明相协调、人与自然和谐共生、走和平发展道路。</div>
-  <div class="warning">易错：共同富裕不是同步富裕、同等富裕；中国式现代化不是西方现代化的简单翻版。</div>
- </div></details>
- <div class="table-wrap"><table><thead><tr><th>时期</th><th>理论发展</th><th>标志性会议</th><th>核心大事</th></tr></thead><tbody>
- <tr><td>2012—2017</td><td>习近平新时代中国特色社会主义思想逐步形成</td><td>十八大</td><td>全面建成小康社会目标、脱贫攻坚、新发展理念、三权分置</td></tr>
- <tr><td>2017—2022</td><td>确立为党的指导思想</td><td>十九大</td><td>主要矛盾新表述、两步走、2020全面小康、脱贫胜利</td></tr>
- <tr><td>2022—至今</td><td>持续丰富发展</td><td>二十大</td><td>系统阐述中国式现代化、高质量发展、新质生产力</td></tr>
- </tbody></table></div>
-</section>
-
-<section class="section" id="land">
- <div class="section-head"><span class="section-no">PART 03</span><h2>土地政策专题</h2><span class="section-desc">一条线看清土地所有制变化</span></div>
- <div class="intro">土地政策不是孤立记忆：政策变化与主要矛盾、统一战线和革命任务相联系。最重要的主线是土地归属：地主私有→农民私有→集体公有；改革开放后集体所有不变，经营方式调整。</div>
- <div class="timeline">
-  <article class="phase"><div class="phase-top"><h3>土地革命战争时期</h3><span class="date">1927—1937</span></div><p><b>政策方向：</b>没收地主土地，分给无地少地农民，废除封建土地所有制。</p><p><b>《井冈山土地法》（1928）：</b>没收一切土地，分配给农民耕种；我党第一个土地法，但侵犯中农利益，土地归属和分配规定存在缺陷。</p><p><b>《兴国土地法》（1929）：</b>将“没收一切土地”改为没收地主阶级土地，保护中农，是政策的重要修正。</p><p><b>土地革命路线：</b>依靠贫雇农，联合中农，限制富农，保护中小工商业者，消灭地主阶级；土地由封建地主所有转为农民个体所有。</p><p><b>目的：</b>发动农民参加革命、支援红军，打破国民党围剿。</p></article>
-  <article class="phase"><div class="phase-top"><h3>全民族抗日战争时期</h3><span class="date">1937—1945</span></div><p><b>政策方向：</b>减租减息。地主减租减息，农民交租交息，不没收地主土地，保留地主土地所有制。</p><p><b>目的：</b>削弱封建剥削，同时团结开明地主、民族资产阶级共同抗日，维护抗日民族统一战线。</p><p><b>本质：</b>削弱封建剥削，但不彻底消灭封建土地制度。</p></article>
-  <article class="phase"><div class="phase-top"><h3>解放战争时期</h3><span class="date">1945—1949</span></div><p><b>政策方向：</b>由减租减息重新转向没收地主土地、实现耕者有其田。</p><p><b>《五四指示》（1946）：</b>由减租减息逐步过渡到没收地主土地分配给农民，是政策转变的过渡性文件。</p><p><b>《中国土地法大纲》（1947）：</b>废除封建性及半封建性剥削的土地制度，实行耕者有其田，按乡村人口平均分配土地，是解放战争时期最核心的土地纲领。</p><p><b>土地改革总路线（《在晋绥干部会议上的讲话》）：</b>依靠贫农，团结中农，有步骤地、有分别地消灭封建剥削制度，发展农业生产。土地仍归农民个体所有。</p><p><b>目的：</b>动员农民支援解放战争。</p></article>
-  <article class="phase"><div class="phase-top"><h3>新中国成立初期土地改革</h3><span class="date">1949—1952</span></div><p><b>文件：</b>1950年《中华人民共和国土地改革法》。</p><p><b>内容：</b>废除地主阶级封建剥削的土地所有制，实行农民土地所有制。</p><p><b>特点：</b>保存富农经济，政治上中立富农，与革命战争时期限制富农不同。</p><p><b>结果：</b>广大无地少地农民获得土地，封建土地制度被废除，土地为农民个体所有。</p></article>
-  <article class="phase"><div class="phase-top"><h3>农业社会主义改造</h3><span class="date">1953—1956</span></div><p><b>政策方向：</b>农民土地私有逐步转为集体所有。</p><p><b>改造路径：</b>互助组→初级农业生产合作社（土地入股）→高级农业生产合作社（集体所有）。</p><p><b>原则：</b>自愿互利、典型示范、国家帮助。</p><p><b>结果：</b>1956年底农业社会主义改造基本完成，农村生产资料公有制确立。</p></article>
-  <article class="phase"><div class="phase-top"><h3>人民公社化时期</h3><span class="date">1958—1978</span></div><p><b>特点：</b>土地集体所有，统一经营、集中劳动、集体分配，经营管理高度集中。</p><p><b>问题：</b>平均主义、“大锅饭”，挫伤农民生产积极性。</p></article>
-  <article class="phase"><div class="phase-top"><h3>家庭联产承包责任制</h3><span class="date">1978年起</span></div><p><b>前提：</b>土地所有权仍归集体，公有制性质没有改变。</p><p><b>内容：</b>承包经营权下放给农户，包产到户、包干到户，调动农民积极性，解放农村生产力。</p><p><b>核心区分：</b>所有权（集体）不变，承包经营和实际经营权由农户行使。</p></article>
-  <article class="phase"><div class="phase-top"><h3>新时代农村土地“三权分置”</h3><span class="date">新时代</span></div><p><b>所有权：</b>农民集体所有。</p><p><b>承包权：</b>归承包农户，保障农户承包权益。</p><p><b>经营权：</b>可以依法流转、出租、入股，由农业经营主体经营。</p><p><b>目的：</b>发展农业适度规模经营，推进农业现代化和乡村振兴。</p></article>
- </div>
- <h3 class="subheading">土地政策横向对照</h3>
- <div class="table-wrap"><table><thead><tr><th>时期</th><th>时间/文件</th><th>核心政策</th><th>土地归属</th><th>富农政策/目的</th><th>易错点</th></tr></thead><tbody>
- <tr><td>土地革命战争</td><td>1928《井冈山土地法》</td><td>没收一切土地、分配耕种</td><td>政策存在缺陷，不能简单等同成熟农民私有路线</td><td>发动农民支援革命</td><td>第一个土地法，但有侵犯中农等缺陷</td></tr>
- <tr><td>土地革命战争</td><td>1929《兴国土地法》</td><td>没收地主阶级土地，保护中农</td><td>农民个体所有方向</td><td>纠正前一土地法缺陷</td><td>不是继续没收一切土地</td></tr>
- <tr><td>土地革命战争</td><td>土地革命路线</td><td>依靠贫雇农、联合中农、限制富农、保护中小工商业者、消灭地主</td><td>农民私有</td><td>支援反围剿</td><td>限制富农</td></tr>
- <tr><td>抗日战争</td><td>1937—1945减租减息</td><td>减租减息、交租交息</td><td>地主土地所有制保留</td><td>团结地主共同抗日</td><td>不是没收地主土地</td></tr>
- <tr><td>解放战争</td><td>1946《五四指示》</td><td>由减租减息转向没收地主土地</td><td>农民私有方向</td><td>动员农民支援内战</td><td>是政策转变，不宜与1947土地纲领混同</td></tr>
- <tr><td>解放战争</td><td>1947《中国土地法大纲》</td><td>废除封建剥削土地制度，耕者有其田</td><td>农民私有</td><td>解放区土改</td><td>解放战争时期核心土地纲领</td></tr>
- <tr><td>解放战争</td><td>1948土地改革总路线</td><td>依靠贫农、团结中农，有步骤、有分别地消灭封建剥削</td><td>农民私有</td><td>发展农业生产</td><td>区别于土地革命路线</td></tr>
- <tr><td>建国初期</td><td>1950—1952土地改革</td><td>废除地主土地所有制，实行农民土地所有制</td><td>农民私有</td><td>保存富农经济</td><td>与革命战争时期限制富农不同</td></tr>
- <tr><td>社会主义改造</td><td>1953—1956农业合作化</td><td>互助组→初级社→高级社</td><td>逐步转为集体所有</td><td>确立社会主义公有制</td><td>不是再次分地，而是私有转公有</td></tr>
- <tr><td>人民公社化</td><td>1958—1978</td><td>统一经营、集中劳动、集体分配</td><td>集体所有</td><td>扩大公有化规模</td><td>平均主义“大锅饭”挫伤积极性</td></tr>
- <tr><td>改革开放</td><td>1978年起</td><td>家庭联产承包责任制</td><td>集体所有，农户承包经营</td><td>解放农村生产力</td><td>不是土地私有化</td></tr>
- <tr><td>新时代</td><td>三权分置</td><td>所有权、承包权、经营权分置</td><td>集体所有；承包权归农户；经营权可依法流转</td><td>规模经营、乡村振兴</td><td>经营权流转不等于所有权转移</td></tr>
- </tbody></table></div>
- <div class="grid2">
-  <div class="info"><h4>主线一｜土地所有制变化</h4><p>封建地主所有→农民个体所有→农村集体所有。1956年后土地所有权保持集体所有，改革开放后变化的是经营方式。</p></div>
-  <div class="info"><h4>主线二｜政策调整依据</h4><p>土地政策随主要矛盾和革命任务调整：土地革命→团结抗日→动员解放战争→完成土改→社会主义改造→改革农村经营体制。</p></div>
- </div>
- <div class="warning"><b>最容易混淆：</b>1956年农业社会主义改造完成前，土地改革后的土地归农民个体所有；1956年后转为集体所有。家庭联产承包责任制没有改变土地集体所有制。</div>
-</section>
-
-<section class="section" id="mao">
- <div class="section-head"><span class="section-no">PART 04</span><h2>毛泽东思想发展</h2><span class="section-desc">阶段、著作、理论、标志关联记忆</span></div>
- <div class="intro">不把所有信息硬塞进一张大表。先按历史阶段理解发展逻辑，再用简表集中对照著作和理论。注意：社会主义建设探索时期的正确理论成果属于毛泽东思想，晚年错误不属于毛泽东思想。</div>
- <div class="timeline">
-  <article class="phase"><div class="phase-top"><h3>萌芽</h3><span class="date">大革命时期｜1919—1927</span></div>
-   <p><b>背景：</b>国共第一次合作，开展反帝反封建大革命，探索中国革命基本问题。</p><p><b>代表著作：</b>《中国社会各阶级的分析》《湖南农民运动考察报告》。</p><p><b>理论要点：</b>分清敌友是革命首要问题；无产阶级是革命领导力量；农民是中国革命主力军。</p><p><b>定位：</b>对中国革命基本问题的初步探索，尚未形成完整理论体系。</p><div class="tags"><span class="tag">无农村包围城市理论</span><span class="tag">理论体系未成型</span></div>
-  </article>
-  <article class="phase"><div class="phase-top"><h3>初步形成</h3><span class="date">土地革命战争时期｜1927—1937</span></div>
-   <p><b>背景：</b>大革命失败后转向农村开展土地革命，与城市中心论斗争。</p><p><b>代表著作：</b>《中国的红色政权为什么能够存在？》《井冈山的斗争》《星星之火，可以燎原》《反对本本主义》。</p><p><b>核心理论：</b>农村包围城市、武装夺取政权道路理论，是毛泽东思想初步形成的标志；提出“没有调查，没有发言权”；初步阐述实事求是思想路线。</p><p><b>标志性事件：</b>井冈山根据地开辟、古田会议、遵义会议。</p><div class="warning">易错：遵义会议是党独立自主解决自身问题的开端，不是毛泽东思想成熟标志。</div>
-  </article>
-  <article class="phase"><div class="phase-top"><h3>成熟</h3><span class="date">全民族抗日战争时期｜1937—1945</span></div>
-   <p><b>背景：</b>民族矛盾上升为主要矛盾，延安相对稳定环境中系统总结革命经验。</p><p><b>代表著作：</b>《实践论》《矛盾论》《论持久战》《〈共产党人〉发刊词》《新民主主义论》《论联合政府》。</p><p><b>核心理论：</b>三大法宝（统一战线、武装斗争、党的建设）；完整阐述新民主主义革命总路线及政治、经济、文化纲领；系统区分新旧民主主义革命，阐述新民主主义社会过渡性质。</p><p><b>标志性事件：</b>延安整风运动、中共七大。</p><div class="callout">《新民主主义论》系统阐述新民主主义理论；中共七大确立毛泽东思想为党的指导思想。毛泽东思想成熟的阶段是抗日战争时期。</div>
-  </article>
-  <article class="phase"><div class="phase-top"><h3>继续发展</h3><span class="date">解放战争时期｜1945—1949</span></div>
-   <p><b>背景：</b>争取和平民主、进行人民解放战争，准备建立新中国。</p><p><b>代表著作：</b>《目前形势和我们的任务》《在晋绥干部会议上的讲话》《论人民民主专政》。</p><p><b>核心理论：</b>新民主主义三大经济纲领；完整提出新民主主义革命总路线和土地改革总路线；人民民主专政理论。</p><p><b>标志性事件：</b>七届二中全会、新中国成立。</p><div class="callout">这一阶段在成熟理论基础上继续丰富，规划建国方案和新中国国体。</div>
-  </article>
-  <article class="phase"><div class="phase-top"><h3>继续发展</h3><span class="date">社会主义革命时期｜1949—1956</span></div>
-   <p><b>背景：</b>新中国成立、恢复国民经济并进行社会主义改造。</p><p><b>代表著作：</b>《论人民民主专政》《为争取国家财政经济状况的基本好转而斗争》等。</p><p><b>核心理论：</b>人民民主专政理论的实践；新民主主义社会建设思想；过渡时期总路线和社会主义改造理论，包含农业、手工业、资本主义工商业改造及和平赎买。</p><p><b>标志性事件：</b>过渡时期总路线提出、1956年三大改造完成。</p><div class="warning">易错：三大改造完成标志社会主义基本制度确立。</div>
-  </article>
-  <article class="phase"><div class="phase-top"><h3>继续发展：社会主义建设道路初步探索</h3><span class="date">1956—1978</span></div>
-   <p><b>背景：</b>社会主义制度建立，探索适合中国国情的社会主义建设道路。</p><p><b>代表著作：</b>《论十大关系》《关于正确处理人民内部矛盾的问题》。</p><p><b>核心理论：</b>《论十大关系》开启探索中国自己的社会主义建设道路；区分敌我矛盾与人民内部矛盾，将正确处理人民内部矛盾作为国家政治生活主题。</p><p><b>标志性事件：</b>中共八大、1957年整风运动。</p><div class="warning">重要区分：这一时期正确的理论原则和经验总结属于毛泽东思想；大跃进、人民公社化和文化大革命中的错误理论不属于毛泽东思想范畴。</div>
-  </article>
- </div>
- <h3 class="subheading">著作与核心考点速查</h3>
- <div class="table-wrap"><table><thead><tr><th>著作</th><th>时期</th><th>核心考点</th></tr></thead><tbody>
- <tr><td>《中国社会各阶级的分析》</td><td>大革命时期</td><td>分清敌友是革命首要问题</td></tr>
- <tr><td>《湖南农民运动考察报告》</td><td>大革命时期</td><td>农民问题、农民是革命主力军</td></tr>
- <tr><td>《中国的红色政权为什么能够存在？》《井冈山的斗争》</td><td>土地革命战争</td><td>农村革命根据地和中国革命道路问题</td></tr>
- <tr><td>《星星之火，可以燎原》</td><td>土地革命战争</td><td>农村包围城市道路理论</td></tr>
- <tr><td>《反对本本主义》</td><td>土地革命战争</td><td>没有调查，没有发言权；实事求是思想路线的初步阐述</td></tr>
- <tr><td>《实践论》《矛盾论》</td><td>抗日战争时期</td><td>认识论、辩证法；反对主观主义</td></tr>
- <tr><td>《论持久战》</td><td>抗日战争时期</td><td>抗日战争战略指导</td></tr>
- <tr><td>《〈共产党人〉发刊词》</td><td>抗日战争时期</td><td>统一战线、武装斗争、党的建设三大法宝</td></tr>
- <tr><td>《新民主主义论》</td><td>抗日战争时期</td><td>系统阐述新民主主义理论，标志毛泽东思想成熟的重要著作</td></tr>
- <tr><td>《论联合政府》</td><td>抗日战争时期</td><td>抗战胜利后的政治主张与联合政府问题</td></tr>
- <tr><td>《目前形势和我们的任务》</td><td>解放战争时期</td><td>新民主主义革命三大经济纲领</td></tr>
- <tr><td>《在晋绥干部会议上的讲话》</td><td>解放战争时期</td><td>完整提出新民主主义革命总路线、土地改革总路线</td></tr>
- <tr><td>《论人民民主专政》</td><td>解放战争时期</td><td>人民民主专政理论、新中国国体理论</td></tr>
- <tr><td>《论十大关系》</td><td>社会主义建设探索时期</td><td>以苏为鉴，探索中国自己的社会主义建设道路的开篇</td></tr>
- <tr><td>《关于正确处理人民内部矛盾的问题》</td><td>社会主义建设探索时期</td><td>两类不同性质矛盾；正确处理人民内部矛盾是国家政治生活主题</td></tr>
- </tbody></table></div>
-</section>
-
-<section class="section" id="chains">
- <div class="section-head"><span class="section-no">REVIEW</span><h2>最后：时间逻辑链</h2><span class="section-desc">考前快速串联</span></div>
- <div class="info"><h4>史纲大时间线</h4><p>1840鸦片战争→旧民主主义革命→1919五四运动、新民主主义革命开端→1949新中国成立、进入新民主主义过渡社会→1956三大改造完成、社会主义制度确立→1978十一届三中全会、改革开放新时期→2012中国特色社会主义新时代。</p></div>
- <div class="info" style="margin-top:10px"><h4>毛泽东思想发展线</h4><p>大革命时期萌芽→土地革命战争时期初步形成→抗日战争时期成熟→解放战争时期继续发展→社会主义革命和建设时期继续发展。</p></div>
- <div class="info" style="margin-top:10px"><h4>土地所有制变化线</h4><p>封建地主土地所有制→土地革命、解放战争和建国初期的农民土地私有→1956年农业社会主义改造后集体所有→改革开放后集体所有不变、承包经营权由农户行使→新时代所有权、承包权、经营权三权分置。</p></div>
- <div class="info" style="margin-top:10px"><h4>统一战线变化线</h4><p>国民革命统一战线（第一次国共合作、党内合作）→破裂→抗日民族统一战线（第二次国共合作、党外合作）→人民民主统一战线→新时代爱国统一战线。</p></div>
-</section>
-<div class="footer">史纲 · 毛中特｜考研政治个人复习手册<br>建议以最新考试大纲、教材和权威辅导资料为准，持续补充与校正。</div>
-</main>
+<div class="sectionhead" id="subjects"><h2>学科目录</h2><span>SUBJECTS · 04</span></div>
+<section class="grid">
+<a class="card" href="./politics/index.html">
+<div class="cardtop"><span class="num">01 / POLITICS</span><span class="status live">已开放 · 首批内容</span></div>
+<div class="symbol" style="color:#984e46">✳</div><h3>思想政治理论</h3><p>史纲 · 毛中特 · 后续专题持续扩充</p><span class="enter">进入知识手册　↗</span>
+</a>
+<div class="card" aria-label="数学一内容预留">
+<div class="cardtop"><span class="num">02 / MATHEMATICS I</span><span class="status">内容预留</span></div>
+<div class="symbol" style="color:#55748a">∑</div><h3>数学一</h3><p>高等数学 · 线性代数 · 概率论与数理统计</p><span class="enter" style="color:#777268">等待添加笔记</span>
 </div>
-<button class="backtop" aria-label="回到顶部" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
-<script>
-function toggleAll(open){document.querySelectorAll('details').forEach(d=>d.open=open)}
-function searchContent(q){
- q=q.trim().toLowerCase();
- document.querySelectorAll('main details, main .phase, main .info, main .table-wrap').forEach(el=>{
-   if(!q){el.style.display='';return}
-   el.style.display=el.innerText.toLowerCase().includes(q)?'':'none';
- });
-}
-const links=[...document.querySelectorAll('.navlink')];
-const sections=[...document.querySelectorAll('main section[id],main h3[id]')];
-window.addEventListener('scroll',()=>{
- let current='';
- sections.forEach(s=>{if(window.scrollY>=s.offsetTop-130)current=s.id});
- links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current));
-});
-</script>
+<div class="card" aria-label="408内容预留">
+<div class="cardtop"><span class="num">03 / COMPUTER SCIENCE</span><span class="status">内容预留</span></div>
+<div class="symbol" style="color:#687766">⌘</div><h3>计算机 408</h3><p>数据结构 · 计算机组成原理 · 操作系统 · 计算机网络</p><span class="enter" style="color:#777268">等待添加笔记</span>
+</div>
+<div class="card" aria-label="英语一内容预留">
+<div class="cardtop"><span class="num">04 / ENGLISH I</span><span class="status">内容预留</span></div>
+<div class="symbol" style="color:#a48651">Aa</div><h3>英语一</h3><p>词汇 · 阅读 · 翻译 · 写作</p><span class="enter" style="color:#777268">等待添加笔记</span>
+</div>
+</section>
+
+<div class="sectionhead" id="features"><h2>知识库设计</h2><span>DESIGNED FOR REVIEW</span></div>
+<section class="features">
+<div class="feature"><b>结构化知识</b><span>按学科、章节、专题分层组织，减少信息堆叠。</span></div>
+<div class="feature"><b>重点与关联</b><span>为易错辨析、专题对比和跨章节关联预留空间。</span></div>
+<div class="feature"><b>持续扩展</b><span>新增科目和知识点时，沿用同一套网站框架。</span></div>
+</section>
+<footer class="footer">2027 考研知识库 · 个人复习项目<br>当前版本：第一版框架。政治模块已导入史纲与毛中特手册；其余科目暂留空位。知识内容仍应结合最新考试大纲、教材与权威资料核对。</footer>
+</div>
 </body>
 </html>
