@@ -9,16 +9,17 @@
 <style>
 :root{--paper:#fbfaf6;--paper2:#fffefb;--ink:#292821;--muted:#777268;--red:#873d38;--line:#e5e0d6;--gold:#a48651;--shadow:0 8px 26px rgba(57,45,29,.05);--serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 var(--serif)}a{color:inherit;text-decoration:none}
-.topbar{position:sticky;top:0;z-index:5;background:rgba(251,250,246,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px 20px}.topinner{max-width:1060px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font:600 12px var(--sans);letter-spacing:.1em;color:var(--red);white-space:nowrap}.nav{display:flex;gap:20px;flex-wrap:wrap;font:12px var(--sans);color:var(--muted)}.nav a:hover{color:var(--red)}
+.topbar{position:sticky;top:0;z-index:5;background:rgba(251,250,246,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px 20px}.topinner{max-width:1060px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand{font:600 12px var(--sans);letter-spacing:.1em;color:var(--red);white-space:nowrap}.subject-nav{display:flex;gap:18px;flex-wrap:wrap;font:12px var(--sans);color:var(--muted)}.subject-nav a[aria-current="page"],.subject-nav a[aria-current="true"],.subject-nav a:hover{color:var(--red)}
 .wrap{max-width:1060px;margin:auto;padding:30px 20px 60px}.hero{background:var(--paper2);border:1px solid var(--line);box-shadow:var(--shadow);padding:clamp(24px,5vw,46px);margin-bottom:28px}.eyebrow{font:11px var(--sans);letter-spacing:.2em;color:var(--red)}h1{font-size:clamp(30px,5vw,46px);font-weight:500;line-height:1.35;letter-spacing:.06em;margin:10px 0}.hero p{max-width:700px;color:var(--muted);font-size:14px;margin:0}.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.pill{border:1px solid #d8c9bc;border-radius:99px;color:var(--red);padding:3px 10px;font:11px var(--sans)}
+.page-layout{display:grid;grid-template-columns:205px minmax(0,1fr);gap:22px;align-items:start}.sidebar{position:sticky;top:82px;max-height:calc(100vh - 100px);overflow:auto;background:var(--paper2);border:1px solid var(--line);padding:14px}.side-title{font:10px var(--sans);letter-spacing:.16em;color:var(--muted);margin:0 0 10px}.course-links{display:grid;gap:3px;margin:0 0 18px}.course-links a,.side-nav a{display:block;padding:7px 8px;border-radius:5px;font-size:13px;color:#5e594f}.course-links a:hover,.course-links a[aria-current="page"],.side-nav a:hover{background:#eee6da;color:var(--red)}.side-nav{display:grid;gap:3px}.page-content{min-width:0}
 .heading{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;margin:32px 0 15px}.heading h2{font-size:22px;font-weight:500;margin:0}.heading span{font:11px var(--sans);color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card,.note{background:var(--paper2);border:1px solid var(--line);padding:18px}.card h3,.note h3{font-size:17px;font-weight:600;color:var(--red);margin:0 0 6px}.card p,.note p{font-size:13px;color:#555147;margin:0}.card ul{margin:8px 0 0;padding-left:1.25em;font-size:13px}.callout{margin-top:16px;padding:12px 15px;border-left:3px solid var(--gold);background:#f5f1e8;font-size:13px}.footer{border-top:1px solid var(--line);padding-top:18px;margin-top:38px;color:var(--muted);font:11px/1.8 var(--sans)}
-@media(max-width:650px){.topinner{align-items:flex-start;flex-direction:column;gap:8px}.nav{gap:14px}.wrap{padding:20px 14px 45px}.grid{grid-template-columns:1fr}}
+@media(max-width:760px){.topinner{align-items:flex-start;flex-direction:column;gap:8px}.subject-nav{gap:14px}.wrap{padding:20px 14px 45px}.page-layout{grid-template-columns:1fr;gap:14px}.sidebar{position:relative;top:auto;max-height:none}.side-nav{display:flex;flex-wrap:wrap}.course-links{display:flex;flex-wrap:wrap}.course-links a,.side-nav a{padding:6px 9px}.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header class="topbar"><div class="topinner">
 <a class="brand" href="../index.html">2027 · STUDY ARCHIVE</a>
-<nav class="nav" aria-label="页面导航"><a href="../politics/index.html">史纲·毛中特</a><a href="#framework">专题框架</a><a href="#review">复习提示</a><a href="../index.html#subjects">全部科目</a></nav>
+<nav class="subject-nav" aria-label="大科目切换"><a href="./index.html" aria-current="true">政治</a><a href="../math/index.html">数学一</a><a href="../cs408/index.html">408</a><a href="../english/index.html">英语一</a></nav>
 </div></header>
 <div class="wrap">
 <section class="hero">
@@ -27,6 +28,14 @@
 <p>围绕新时代坚持和发展中国特色社会主义的理论主线，建立主题目录与复习框架。具体表述和考点以当年考试大纲、教材及权威资料为准。</p>
 <div class="pills"><span class="pill">理论主题</span><span class="pill">重要部署</span><span class="pill">重点辨析</span></div>
 </section>
+<div class="page-layout">
+<aside class="sidebar">
+<p class="side-title">POLITICS / 政治专题</p>
+<nav class="course-links" aria-label="政治专题切换"><a href="./index.html">史纲 · 毛中特</a><a href="./new-thought.html" aria-current="page">新思想</a></nav>
+<p class="side-title">NEW THOUGHT / 目录</p>
+<nav class="side-nav" aria-label="新思想专题目录"><a href="#framework">专题框架</a><a href="#review">复习提示</a></nav>
+</aside>
+<main class="page-content">
 <section id="framework">
 <div class="heading"><h2>专题框架</h2><span>TOPIC MAP</span></div>
 <div class="grid">
@@ -44,6 +53,8 @@
 <div class="callout">本页为新建专题界面与复习目录。后续补充具体知识内容时，请对照最新考纲和教材校订。</div>
 </section>
 <footer class="footer">2027 考研知识库 · 政治专题<br><a href="../politics/index.html">返回史纲·毛中特手册</a>　·　<a href="../index.html">返回首页</a></footer>
+</main>
+</div>
 </div>
 </body>
 </html>
