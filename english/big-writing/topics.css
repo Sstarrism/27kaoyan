@@ -451,6 +451,15 @@ a { color: inherit; }
   border: 1px solid #e5dfd3;
 }
 
+.raw-table-number {
+  padding: 5px 10px;
+  border-bottom: 1px solid #e5dfd3;
+  background: #faf7ef;
+  color: var(--topic-muted);
+  font: 10px/1.6 var(--topic-sans);
+  letter-spacing: .08em;
+}
+
 .raw-table {
   width: 100%;
   border-collapse: collapse;
