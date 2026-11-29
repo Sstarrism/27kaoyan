@@ -462,6 +462,7 @@ a { color: inherit; }
 
 .raw-table {
   width: 100%;
+  min-width: 600px;
   border-collapse: collapse;
   table-layout: fixed;
   background: #fffefb;
