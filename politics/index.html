@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fbfaf6">
 <title>史纲 · 毛中特｜2027 考研知识库</title>
+<link rel="stylesheet" href="../assets/navigation.css">
 <style>
 :root{
   --paper:#fbfaf6;--paper2:#fffefb;--ink:#292821;--muted:#777268;
@@ -100,7 +101,7 @@ th,td{border:1px solid var(--line);padding:9px 10px;vertical-align:top}
  body{font-size:15px}
 }
 @media print{
- .topbar,.sidebar,.top-actions,.backtop{display:none!important}
+ .site-header,.sidebar,.top-actions,.backtop{display:none!important}
  body{background:white;color:#111}
  .layout{display:block;max-width:none}
  .hero{box-shadow:none;margin:0 0 20px}
@@ -110,9 +111,13 @@ th,td{border:1px solid var(--line);padding:9px 10px;vertical-align:top}
 </style>
 </head>
 <body>
-<header class="topbar"><div class="topinner"><a class="brand" href="../index.html" style="text-decoration:none;color:var(--red);font-family:var(--sans);font-size:12px;white-space:nowrap">2027 · STUDY ARCHIVE</a>
-  <nav class="subject-nav" aria-label="大科目切换"><a href="./index.html" aria-current="page">政治</a><a href="../math/index.html">数学一</a><a href="../cs408/index.html">408</a><a href="../english/index.html">英语一</a></nav>
-  <div class="top-actions"><button class="smallbtn" onclick="toggleAll(true)">展开全部</button><button class="smallbtn" onclick="toggleAll(false)">收起全部</button></div>
+<header class="site-header"><div class="site-header-inner">
+<div class="site-topline">
+<a class="site-brand" href="../index.html">27考研知识库</a>
+<nav class="site-subjects" aria-label="学科导航"><a href="./index.html" aria-current="page">政治</a><a href="../math/index.html">数学一</a><a href="../cs408/index.html">408</a><a href="../english/index.html">英语一</a></nav>
+<div class="site-tools top-actions"><button class="smallbtn" onclick="toggleAll(true)">展开全部</button><button class="smallbtn" onclick="toggleAll(false)">收起全部</button></div>
+</div>
+<nav class="site-breadcrumbs" aria-label="当前位置"><a href="../index.html">首页</a><span class="site-separator">/</span><span aria-current="page">政治 · 史纲与毛中特</span></nav>
 </div></header>
 <section class="hero">
  <div class="kicker">HISTORY & MAO ZEDONG THOUGHT</div>
