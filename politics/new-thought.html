@@ -17,28 +17,28 @@
 h1{font-size:clamp(30px,5vw,46px);font-weight:500;line-height:1.35;margin:10px 0 8px;letter-spacing:.06em}
 .hero p{color:var(--muted);margin:0;max-width:760px;font-size:14px}
 .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.pill{font:11px var(--sans);color:var(--red);border:1px solid #d8c2b7;padding:3px 10px;border-radius:99px}
-.layout{max-width:1160px;margin:0 auto 64px;padding:0 18px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:26px;align-items:start}
-.sidebar{align-self:start;position:sticky;top:88px;background:var(--paper2);border:1px solid var(--line);padding:15px 13px;max-height:calc(100vh - 104px);overflow:auto}
+.layout{max-width:1120px;margin:0 auto 60px;padding:0 16px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:start}
+.sidebar{align-self:start;position:sticky;top:76px;background:var(--paper2);border:1px solid var(--line);padding:16px 14px;max-height:calc(100vh - 94px);overflow:auto;overscroll-behavior:contain}
 .side-title{font:10px var(--sans);letter-spacing:.18em;color:var(--muted);margin:0 0 9px}
 .course-links{display:grid;gap:3px;margin:0 0 18px}.course-links a,.navlink{display:block;text-decoration:none;padding:7px 9px;border-radius:5px;font-size:13px;color:#5e594f}
 .course-links a:hover,.course-links a[aria-current="page"],.navlink:hover,.navlink.active{background:#eee6da;color:var(--red)}
 .searchbox{width:100%;border:1px solid var(--line);background:#fffdf8;border-radius:4px;padding:9px 10px;font:13px var(--sans);margin:4px 0 10px}
 #toc{display:grid;gap:2px}.navlink.sub{padding-left:18px;font-size:12px;color:var(--muted)}
-main{min-width:0}.major{margin:0 0 48px;scroll-margin-top:94px}#content>.major-title{font-size:27px;font-weight:500;line-height:1.4;letter-spacing:.04em;border-bottom:1px solid var(--line);padding:0 0 13px;margin:0 0 20px}
-.topic-title{font-size:21px;font-weight:500;line-height:1.5;margin:0 0 14px;padding:0 0 9px;border-bottom:1px solid #e9e3d9;color:#38342d}
-h4{font-size:17px;font-weight:600;line-height:1.55;margin:24px 0 8px;padding-left:11px;border-left:3px solid var(--red);scroll-margin-top:94px}
+main{min-width:0}.major-section{margin:0 0 48px;scroll-margin-top:90px}.major-title{font-size:27px;font-weight:500;line-height:1.4;letter-spacing:.04em;border-bottom:1px solid var(--line);padding:0 0 13px;margin:0 0 20px;scroll-margin-top:90px}
+.topic-section{margin:0 0 28px;scroll-margin-top:90px}.topic-title{font-size:21px;font-weight:500;line-height:1.5;margin:20px 0 14px;padding:0 0 9px;border-bottom:1px solid #e9e3d9;color:#38342d;scroll-margin-top:90px}
+.knowledge-card{background:var(--paper2);border:1px solid var(--line);padding:15px 18px;margin:11px 0;box-shadow:0 3px 12px rgba(57,45,29,.035);scroll-margin-top:90px}
+h4{font-size:17px;font-weight:600;line-height:1.55;margin:0 0 10px;padding-left:11px;border-left:3px solid var(--red);scroll-margin-top:90px}
 p{margin:10px 0 13px;color:#49463e}strong{color:#7e3c36;font-weight:650}
 ul,ol{padding-left:1.55em;margin:9px 0 16px}li{padding-left:3px;margin:5px 0;color:#49463e}
 .lead{background:#eee8dc;border-left:3px solid var(--red);padding:13px 17px;margin:14px 0 20px;font-size:14px}
 .callout{background:#f4eee3;border-left:3px solid var(--gold);padding:12px 16px;margin:14px 0 18px;font-size:14px}
 .table-wrap{overflow-x:auto;margin:16px 0 20px;border:1px solid var(--line);background:var(--paper2)}
 table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.7}th{background:#eee7dc;color:#51483d;font-weight:600;text-align:left}th,td{border-bottom:1px solid var(--line);padding:11px 13px;vertical-align:top}tr:last-child td{border-bottom:0}
-#content>.major-title{scroll-margin-top:94px}#content>.topic-title{scroll-margin-top:94px}
 .footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font:12px/1.8 var(--sans);text-align:center;margin-top:42px}
 .backtop{position:fixed;right:18px;bottom:18px;border:1px solid var(--line);background:rgba(251,249,244,.96);border-radius:50%;width:42px;height:42px;color:var(--red);box-shadow:var(--shadow);cursor:pointer}
 .no-result{display:none;padding:18px;background:#f4eee3;color:var(--muted);font-size:14px}
-@media(max-width:780px){.hero{margin:14px 12px 18px;padding:23px 19px}.layout{display:block;padding:0 12px}.sidebar{position:relative;top:auto;max-height:none;margin-bottom:22px;padding:12px}.sidebar #toc{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}.navlink.sub{display:none}.course-links{display:flex;flex-wrap:wrap}.hero:after{font-size:42px}#content>.major-title{font-size:24px}.topic-title{font-size:19px}body{font-size:15px}th,td{padding:9px 10px}}
-@media print{.site-header,.sidebar,.backtop{display:none!important}.hero{box-shadow:none;margin:0 0 20px}.layout{display:block;max-width:none}#content>.major-title,#content>.topic-title{break-inside:avoid}h2,h3,h4{break-after:avoid}.table-wrap{overflow:visible}details{break-inside:avoid}}
+@media(max-width:780px){.hero{margin:14px 12px 18px;padding:23px 19px}.layout{display:block;padding:0 12px}.sidebar{position:relative;top:auto;max-height:none;margin-bottom:22px;padding:12px}.sidebar #toc{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}.navlink.sub{display:none}.course-links{display:flex;flex-wrap:wrap}.hero:after{font-size:42px}.major-title{font-size:24px}.topic-title{font-size:19px}.knowledge-card{padding:14px}body{font-size:15px}th,td{padding:9px 10px}}
+@media print{.site-header,.sidebar,.backtop{display:none!important}.hero{box-shadow:none;margin:0 0 20px}.layout{display:block;max-width:none}.major-title,.topic-title{break-inside:avoid}.knowledge-card{break-inside:avoid;box-shadow:none}h2,h3,h4{break-after:avoid}.table-wrap{overflow:visible}details{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -55,6 +55,7 @@ table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.7}th{back
 <h1>新时代 · 习思想</h1>
 <p>以时间线建立历史坐标，以总纲框架定位知识体系，再进入专题正文。页面保留完整论述，重点突出、段落清晰，适合系统复习与考前检索。</p>
 <div class="meta"><span class="pill">会议时间线</span><span class="pill">理论总纲</span><span class="pill">五位一体</span><span class="pill">重点专题</span><span class="pill">考点检索</span></div>
+</section>
 
 <div class="layout">
 <aside class="sidebar">
@@ -555,7 +556,29 @@ table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.7}th{back
 <script>
 (function(){
  const toc=document.getElementById('toc');
- const headings=[...document.querySelectorAll('#content h2,#content h3')];
+ const content=document.getElementById('content');
+ function groupByHeading(parent,selector,className){
+   let group=null;
+   [...parent.children].forEach(child=>{
+     if(child.matches('.no-result,.footer')){group=null;return}
+     if(child.matches(selector)){
+       group=document.createElement('section');
+       group.className=className;
+       parent.insertBefore(group,child);
+       group.appendChild(child);
+     }else if(group){
+       group.appendChild(child);
+     }
+   });
+ }
+ groupByHeading(content,'h2.major-title','major-section');
+ [...content.querySelectorAll('.major-section')].forEach(section=>{
+   groupByHeading(section,'h3.topic-title','topic-section');
+ });
+ [...content.querySelectorAll('.topic-section')].forEach(section=>{
+   groupByHeading(section,'h4','knowledge-card');
+ });
+ const headings=[...content.querySelectorAll('h2,h3')];
  headings.forEach((h,i)=>{
    if(!h.id) h.id='heading-'+i;
    const a=document.createElement('a');
